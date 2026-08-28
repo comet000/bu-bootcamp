@@ -33,6 +33,14 @@ public class GradeAnalyzerTest {
     @Test 
     void calculateAverage_handlesAllSameValues() { 
         ArrayList<Integer> scores = new ArrayList<>(Arrays.asList(88, 88, 88)); 
-        assertEquals(88.0, GradeAnalyzer.calculateAverage(scores)); 
+        assertEquals(88.0, GradeAnalyzer.calculateAverage(scores));
+
+    }    
+ 
+    @Test 
+    void calculateAverage_handlesTenSpecificValues() { 
+        ArrayList<Integer> scores = new ArrayList<>(Arrays.asList(10, 11, 99, 94, 24, 91, 54, 89, 77, 54)); 
+        assertEquals(60.3, GradeAnalyzer.calculateAverage(scores));                
+
     }
 }
